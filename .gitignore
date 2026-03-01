@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# PyInstaller
+*.spec
+build/
+dist/
+*.pyz
+localpycs/
+# si usas una carpeta específica para la aplicación
+/audiobook_converter.pyz
+
+# IDEs/editor configs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# virtualenv/venv
+venv/
+env/
+ENV/
+.venv/
+
+# logs and databases
+*.log
+*.sqlite3
+*.db
+
+# system files
+Thumbs.db
+
+# otros
+*.pyc
